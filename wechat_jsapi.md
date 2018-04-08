@@ -47,7 +47,7 @@ $json = $jsapi->getConfig();
 ```php
 $array = $jsapi->getConfig(true);
 ```
-如果需要使用自定义url ，可将第二个参数设为非空(url) ：
+如果需要使用自定义url ，可将第二个参数设为非空的String (url)：
 
 ```php
 $array = $jsapi->getConfig(false,'http://www.xxxx.com/Payment/created.html');
