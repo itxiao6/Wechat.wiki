@@ -42,10 +42,15 @@ $jsapi->enableDebug();
 $json = $jsapi->getConfig();
 ```
 
-如果需要返回 ``array``，可将第二个参数设为 ``true``：
+如果需要返回 ``array``，可将第一个参数设为 ``true``：
 
 ```php
 $array = $jsapi->getConfig(true);
+```
+如果需要使用自定义url ，可将第二个参数设为非空(url) ：
+
+```php
+$array = $jsapi->getConfig(false,'http://www.xxxx.com/Payment/created.html');
 ```
 
 ### 将配置注入到 Jssdk
