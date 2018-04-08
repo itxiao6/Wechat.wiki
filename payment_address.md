@@ -32,6 +32,11 @@ $json = $config->getConfig();
 
 ```php
 $array = $config->getConfig(true);
+
+可以使用第二个参数让其使用自定义的url，此操作用于前后端分离或者使用swoole开发web 接口的时候用到。：
+
+```php
+$array = $config->getConfig(false,'http://www.xxxx.com/Payment/created.html');
 ```
 
 Javascript

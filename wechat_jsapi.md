@@ -50,7 +50,7 @@ $array = $jsapi->getConfig(true);
 如果需要使用自定义url ，可将第二个参数设为非空的String (url)。此操作用于前后端分离或者使用swoole开发web 接口的时候用到：
 
 ```php
-$array = $jsapi->getConfig(false,'http://www.xxxx.com/Payment/created.html');
+$json = $jsapi->getConfig(false,'http://www.xxxx.com/Payment/created.html');
 ```
 
 ### 将配置注入到 Jssdk
